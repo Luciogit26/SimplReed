@@ -1,0 +1,23 @@
+# Gradle & Android build outputs
+.gradle/
+build/
+app/build/
+captures/
+.cxx/
+.externalNativeBuild/
+
+# Local machine config
+local.properties
+
+# IDE
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Signing keys & temporary files
+*.jks
+*.keystore
+tmp_*/
+*.tar.bz2
+*.apk
