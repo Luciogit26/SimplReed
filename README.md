@@ -27,6 +27,13 @@
 
 ---
 
+## Installation / Installazione su Android
+
+1. Download the latest `SimplReed-*-arm64.apk` from [GitHub Releases](https://github.com/Luciogit26/SimplReed/releases/latest).
+2. **Android / Google Play Protect warning (normal for GitHub APKs):**
+   - Since the APK is distributed directly via GitHub (outside Google Play), Android may say it doesn't recognize the developer.
+   - Tap **"More details" → "Install anyway"** *(in italiano: **"Altri dettagli" → "Installa comunque"**)*.
+
 ## Build from Source
 
 Requirements: **JDK 17**, **Android SDK (API 35)**, **Gradle 8.11+**.
